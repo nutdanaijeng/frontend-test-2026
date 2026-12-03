@@ -1,12 +1,14 @@
 import Header from '#/components/features/header'
+import { FeatureFlagEditor } from './feature-flag-editor'
 
 function YourCode() {
   return (
     <section>
       <Header
-        title="Create Your Code Here"
-        subTitle="คุณสามารถเขียนโค้ดของคุณได้ที่นี่และลบโค๊ดตัวอย่างทิ้งได้เลย"
+        title="Feature Flag Editor"
+        subTitle="สร้าง Feature Flag พร้อม targeting rules แบบซ้อนกันได้ และดู JSON output แบบ real-time"
       />
+      <FeatureFlagEditor />
     </section>
   )
 }
